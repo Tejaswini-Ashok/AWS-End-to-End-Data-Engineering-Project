@@ -1,12 +1,15 @@
 Cloud Data Pipeline Mastery: End-to-End Analytics with AWS
 
 Abstract
+
 This project, titled "Cloud Data Pipeline Mastery: End-to-End Analytics with AWS," focuses on building a versatile and scalable data engineering pipeline using AWS services to analyze and visualize any dataset. For this implementation, we used the Spotify dataset, but the architecture is designed to accommodate any dataset, making it suitable for a wide range of real-world applications in data-driven decision-making. By leveraging AWS Glue, S3, Athena, and QuickSight, this project provides an efficient, scalable, and cost-effective solution for processing and analyzing data, offering valuable insights to stakeholders.
 
 Introduction
+
 In this project, we will build a comprehensive data engineering pipeline using AWS cloud services. While we demonstrate the pipeline with the Spotify dataset, the project architecture is flexible enough to handle any dataset. The focus is on processing and analyzing data using various AWS tools like S3, Glue, Athena, and QuickSight.
 
 Project Architecture Overview
+
 Staging Layer: Raw data is stored in an S3 bucket.
 ETL Pipeline: AWS Glue processes and transfers data from the staging layer to the data warehouse.
 Data Warehouse: Processed data is stored in another S3 bucket.
@@ -33,18 +36,21 @@ Project Implementation
 Please refer to the runbook guide in this repository for detailed steps along with the screenshots.
 
 Setting Up AWS IAM User
+
 In this step, we create an IAM user in AWS with specific permissions required for the project. The user will have access to S3, Glue, Athena, and QuickSight services. This ensures that the user has the necessary roles to interact with AWS services securely.
 
 <img width="620" height="335" alt="1" src="https://github.com/user-attachments/assets/3319a14e-646d-459f-bfd5-fffb5abfe16b" />
 
 
 Creating S3 Buckets
+
 We set up S3 buckets to store raw and processed data. The staging folder in the S3 bucket will hold the raw data files, while the data-warehouse folder will store the processed data. This separation ensures organized storage and easy retrieval of data at different stages of the pipeline.
 
 
 <img width="531" height="230" alt="2" src="https://github.com/user-attachments/assets/abfb7274-f338-4db5-8487-0d6bc0556605" />
 
 Setting Up AWS Glue for ETL
+
 AWS Glue is used to create a data pipeline that automates the process of extracting data from the staging folder, transforming it by joining and cleaning the data, and then loading it into the data-warehouse folder. This step highlights the power of Glue in managing ETL (Extract, Transform, Load) operations seamlessly.
 
 
@@ -53,6 +59,7 @@ AWS Glue is used to create a data pipeline that automates the process of extract
 
 
 Creating a Data Catalog with AWS Glue Crawler
+
 AWS Glue Crawler scans the processed data in the data-warehouse folder and automatically creates a data catalog, which consists of databases and tables. This catalog allows for easier querying and management of data within AWS, enabling structured data analysis.
 
 <img width="616" height="320" alt="3" src="https://github.com/user-attachments/assets/0c79f949-5558-49aa-a02d-5d70e5297ac4" />
@@ -60,12 +67,14 @@ AWS Glue Crawler scans the processed data in the data-warehouse folder and autom
 
 
 Querying Data with AWS Athena
+
 In this step, we use AWS Athena to run SQL queries on the processed data stored in S3. Athena allows us to perform interactive queries directly on the data, providing valuable insights without the need for complex infrastructure. The query results are stored in a designated S3 bucket for further analysis.
 
 
 <img width="625" height="235" alt="q" src="https://github.com/user-attachments/assets/47ee6455-4a58-40df-ae01-d062b7d1369d" />
 
 Visualizing Data with AWS QuickSight
+
 Finally, we connect AWS QuickSight to Athena to visualize the data. QuickSight offers an intuitive interface to create charts, graphs, and dashboards based on the processed data. These visualizations can be shared with stakeholders, providing them with actionable insights from the data.
 
 <img width="623" height="342" alt="et" src="https://github.com/user-attachments/assets/bf86c438-08b3-43e5-9dc0-e36dcb51202f" />
