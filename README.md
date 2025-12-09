@@ -1,4 +1,5 @@
 Cloud Data Pipeline Mastery: End-to-End Analytics with AWS
+
 Abstract
 This project, titled "Cloud Data Pipeline Mastery: End-to-End Analytics with AWS," focuses on building a versatile and scalable data engineering pipeline using AWS services to analyze and visualize any dataset. For this implementation, we used the Spotify dataset, but the architecture is designed to accommodate any dataset, making it suitable for a wide range of real-world applications in data-driven decision-making. By leveraging AWS Glue, S3, Athena, and QuickSight, this project provides an efficient, scalable, and cost-effective solution for processing and analyzing data, offering valuable insights to stakeholders.
 
